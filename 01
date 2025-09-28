@@ -1,0 +1,10 @@
+$ mkdir my-app && cd my-app
+$ git init                         
+$ echo "hello" > README.md      
+$ git add README.md              
+$ git commit -m "feat: init"   
+
+# Push to GitHub (repo must exist on GitHub first)
+$ git branch -M main
+$ git remote add origin https://github.com/<user>/my-app.git
+$ git push -u origin main
